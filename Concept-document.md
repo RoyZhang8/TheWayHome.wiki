@@ -2,7 +2,7 @@
 <ol>
   <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#game-overview">Game Overview</a></li>
     <ol>
-      <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#game-overview">High Concept</a></li>
+      <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#11-high-concept">High Concept</a></li>
     </ol>
   <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#game-features">Game Features</a></li>
   <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#platform-requirements">Platform requirements</a></li>
