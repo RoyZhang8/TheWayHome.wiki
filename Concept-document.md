@@ -1,15 +1,15 @@
 <h1>Table of Contents</h1>
 <ol>
-  <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document/_edit#game-overview">Game Overview</a></li>
-  <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document/_edit#game-features">Game Features</a></li>
-  <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document/_edit#platform-requirements">Platform requirements</a></li>
+  <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#game-overview">Game Overview</a></li>
+  <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#game-features">Game Features</a></li>
+  <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#platform-requirements">Platform requirements</a></li>
     <ol>
       <li>Indented item</li>
       <li>Indented item</li>
     </ol>
   </li>
-  <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document/_edit#game-objectives">Game Objectives</a></li>
-  <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document/_edit#game-synopsis">Game Synopsis</a></li>
+  <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#game-objectives">Game Objectives</a></li>
+  <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#game-synopsis">Game Synopsis</a></li>
 </ol>
 
 <h1>Game Overview</h1>
