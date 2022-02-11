@@ -61,3 +61,8 @@
 
 
 <h1>Game Premise</h1>
+<p>The Way Home is a puzzle game. The character of this game lives on a Rubik's cube and one day he can't find his way home. But there are other monsters are lives on the Rubik's cube. The characters need to avoid these monsters and find his way home. </p>
+<h2>4.1 Game Setting </h2>
+<p>The entire game takes place on a Rubik's cube. Characters and homes and monsters appear randomly on any side of the cube. Players can turn the cube to find their characters and find their way home. </p>
+<h2>4.2 Player's Role </h2>
+<p>The player takes on the role of God to help the character find his way home. </p>
