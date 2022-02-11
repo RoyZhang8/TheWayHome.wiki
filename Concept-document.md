@@ -78,7 +78,7 @@
 <p>The entire game takes place on a Rubik's cube. Characters and homes and monsters appear randomly on any side of the cube. Players can turn the cube to find their characters and help the character find his way home. </p>
 
 <img src="https://assetstorev1-prd-cdn.unity3d.com/package-screenshot/4907ba51-725a-4d19-8811-86244fa3e488_scaled.jpg" alt="Sample" width="800" height="800">
-<p>It will look something like this, but this is the picture form other people's work called KUBIKOS - Cube Village & Farm Kit<br>https://www.gameassetdeals.com/asset/137877/kubikos-cube-village-farm-kit</p>
+<p>It will look something like this, but this is the picture form other people's work called KUBIKOS - Cube Village & Farm Kit<br><a href="https://www.gameassetdeals.com/asset/137877/kubikos-cube-village-farm-kit">https://www.gameassetdeals.com/asset/137877/kubikos-cube-village-farm-kit</a></p>
 
 
 
