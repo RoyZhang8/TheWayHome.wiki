@@ -5,10 +5,12 @@
       <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#11-high-concept">High Concept</a></li>
     </ol>
   <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#game-features">Game Features</a></li>
-  <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#platform-requirements">Platform requirements</a></li>
   <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#game-objectives">Game Objectives</a></li>
-  <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#game-synopsis">Game Synopsis</a></li>
+  <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#game-premise">Game Premise</a></li>
 </ol>
+
+
+
 
 
 
@@ -22,23 +24,40 @@
 </ul>
 
 <h2>1.1 High Concept</h2>
-<p>12345</p>
+<p>The Way Home is a puzzle game for all ages people. My goal is to let everyone can find some fun in this game and also the sense of achievement when they are solving the puzzles successfully. This game is based on the Rubik's cube, but people who do not know the Rubik's cube can quickly adapt to the rules of the game. Players need to help the person who lives on the cube find his way to home. </p>
+<blockquote>
+  <p>Turn the cube to help the character find his way home! </p>
+  <p> If one turn is not enough, try again! </p>
+</blockquote>
+
+
+
 
 
 
 <h1>Game Features</h1>
+<h2>2.1 Unique Selling Point</h2>
+<ul>
+  <li>Rubik's cube, but not rubik's cube rules</li>
+  <li>Puzzle game</li>
+  <li>Fun for all age</li>
+</ul>
 
 
 
-
-<h1>Platform requirements</h1>
 
 
 
 
 <h1>Game Objectives</h1>
+<p>The objective of the game is to find the position of the character and the character's home on the Rubik's cube by turning the cube, and then control the character to return to their home by using the WASD key on the keyboard. </p>
+<h2>3.1 Sub-Objectives</h2>
+<p>Players may find monsters or obstacles by turning a Rubik's cube, and players need to help the character in game to avoid those things to survive. </p>
 
 
 
 
-<h1>Game Synopsis</h1>
+
+
+
+<h1>Game Premise</h1>
