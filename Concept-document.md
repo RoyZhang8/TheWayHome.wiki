@@ -2,22 +2,22 @@
 <ol>
   <li><a href="https://github.com/RoyZhang8/TheWayHome/wiki/Concept-document#game-overview">Game Overview</a></li>
     <ol>
-      <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#11-high-concept">High Concept</a></li>
+      <li><a href="https://github.com/RoyZhang8/TheWayHome/wiki/Concept-document#11-high-concept">High Concept</a></li>
     </ol>
-  <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#game-features">Game Features</a></li>
+  <li><a href="https://github.com/RoyZhang8/TheWayHome/wiki/Concept-document#game-features">Game Features</a></li>
     <ol>
-      <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#21-unique-selling-point">Unique Selling Points</a></li>
+      <li><a href="https://github.com/RoyZhang8/TheWayHome/wiki/Concept-document#21-unique-selling-point">Unique Selling Points</a></li>
     </ol>
-  <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#game-objectives">Game Objectives</a></li>
+  <li><a href="https://github.com/RoyZhang8/TheWayHome/wiki/Concept-document#game-objectives">Game Objectives</a></li>
     <ol>
-      <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#31-sub-objectives">Sub-Objectives</a></li>
+      <li><a href="https://github.com/RoyZhang8/TheWayHome/wiki/Concept-document#31-sub-objectives">Sub-Objectives</a></li>
     </ol>
-  <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#game-premise">Game Premise</a></li>
+  <li><a href="https://github.com/RoyZhang8/TheWayHome/wiki/Concept-document#game-premise">Game Premise</a></li>
     <ol>
-      <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#41-game-setting-">Game Setting</a></li>
+      <li><a href="https://github.com/RoyZhang8/TheWayHome/wiki/Concept-document#41-game-setting-">Game Setting</a></li>
     </ol>
     <ol>
-      <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#42-players-role-">Player's Role</a></li>
+      <li><a href="https://github.com/RoyZhang8/TheWayHome/wiki/Concept-document#42-players-role-">Player's Role</a></li>
     </ol>
 </ol>
 
