@@ -36,7 +36,7 @@
 </ul>
 
 <h2>1.1 High Concept</h2>
-<p>The Way Home is a puzzle game for all ages people. My goal is to let everyone can find some fun in this game and also the sense of achievement when they are solving the puzzles successfully. This game is based on the Rubik's cube, but people who do not know the Rubik's cube can quickly adapt to the rules of the game. Players need to help the person who lives on the cube find his way to home. </p>
+<p>The Way Home is a puzzle game for all ages people. My goal is to let everyone can find some fun in this game and also the sense of achievement when they are solving the puzzles successfully. This game is based on the Rubik's cube, but people who do not know the Rubik's cube can also quickly adapt to the rules of the game. Players need to help the character who lives on the cube find his way to home. </p>
 <blockquote>
   <p>Turn the cube to help the character find his way home! </p>
   <p> If one turn is not enough, try again! </p>
