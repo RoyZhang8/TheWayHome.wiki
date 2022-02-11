@@ -62,7 +62,7 @@
 
 
 <h1>Game Objectives</h1>
-<p>The objective of the game is to find the position of the character and the character's home on the Rubik's cube by turning the cube, and then control the character to return to their home by using the WASD key on the keyboard. </p>
+<p>This game is based on a Rubik's cube, and the characters and home in this game will appear randomly on any side of the cube. The objective of the game is to find the position of the character and the character's home on the Rubik's cube by turning the cube, and then move the character and the home at the top of the Rubik's cube. After that, the player can control the character to return to his home by using the WASD key on the keyboard to move. </p>
 <h2>3.1 Sub-Objectives</h2>
 <p>Players may find monsters or obstacles by turning a Rubik's cube, and players need to help the character in game to avoid those things to survive. </p>
 
