@@ -1,6 +1,6 @@
 <h1>Table of Contents</h1>
 <ol>
-  <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#game-overview">Game Overview</a></li>
+  <li><a href="https://github.com/RoyZhang8/TheWayHome/wiki/Concept-document#game-overview">Game Overview</a></li>
     <ol>
       <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#11-high-concept">High Concept</a></li>
     </ol>
