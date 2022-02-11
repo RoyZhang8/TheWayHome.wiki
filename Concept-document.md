@@ -5,8 +5,20 @@
       <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#11-high-concept">High Concept</a></li>
     </ol>
   <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#game-features">Game Features</a></li>
-  <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#game-objectives">Game Objectives</a></li>
+    <ol>
+      <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#21-uniqie-selling-points">Unique Selling Points</a></li>
+    </ol>
+  <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#sub-objectives">Game Objectives</a></li>
+    <ol>
+      <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#31-high-concept">Sub-Objectives</a></li>
+    </ol>
   <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#game-premise">Game Premise</a></li>
+    <ol>
+      <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#41-game-setting">Game Setting</a></li>
+    </ol>
+    <ol>
+      <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#42-player's-role">Player's Role</a></li>
+    </ol>
 </ol>
 
 
