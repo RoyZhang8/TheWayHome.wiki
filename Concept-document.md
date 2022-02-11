@@ -10,14 +10,14 @@
     </ol>
   <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#game-objectives">Game Objectives</a></li>
     <ol>
-      <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#31-sub-concept">Sub-Objectives</a></li>
+      <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#31-sub-objectives">Sub-Objectives</a></li>
     </ol>
   <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#game-premise">Game Premise</a></li>
     <ol>
-      <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#41-game-setting">Game Setting</a></li>
+      <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#41-game-setting-">Game Setting</a></li>
     </ol>
     <ol>
-      <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#42-player's-role">Player's Role</a></li>
+      <li><a href="https://github.com/RoyZhang8/DrunkMan/wiki/Concept-document#42-players-role-">Player's Role</a></li>
     </ol>
 </ol>
 
